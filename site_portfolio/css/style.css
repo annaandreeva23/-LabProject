@@ -1,0 +1,503 @@
+/* ОСНОВНІ НАЛАШТУВАННЯ */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #fff7fb;
+    color: #493744;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: min(1100px, 90%);
+    margin: 0 auto;
+}
+
+/* ШАПКА САЙТУ */
+.site-header,
+.page-header {
+    text-align: center;
+    padding: 38px 20px 28px;
+    background: linear-gradient(135deg, #ffe0ef, #fff1f7 55%, #f8d8e8);
+}
+
+.logo {
+    margin: 0 0 12px;
+    color: #b94f82;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+
+.logo span {
+    color: #e99abb;
+}
+
+.site-header h1,
+.page-header h1 {
+    margin: 8px 0;
+    color: #743d5b;
+    font-size: clamp(28px, 5vw, 46px);
+}
+
+.site-header h2,
+.page-header h2 {
+    margin: 0;
+    color: #a45d7e;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.header-text {
+    margin: 12px auto 0;
+    max-width: 620px;
+}
+
+/* ПРАКТИЧНА №5: АНІМАЦІЯ КВАДРАТА */
+.square {
+    width: 48px;
+    height: 48px;
+    margin: 22px auto 0;
+    border-radius: 12px;
+    background-color: #e58bb4;
+    animation-name: spin;
+    animation-duration: 4s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+        background-color: #e58bb4;
+    }
+    25% {
+        background-color: #f5c2d8;
+    }
+    100% {
+        transform: rotate(360deg);
+        background-color: #c76b98;
+    }
+}
+
+/* МЕНЮ */
+.main-nav {
+    min-height: 66px;
+    padding: 12px 5%;
+    background: #ffffff;
+    border-bottom: 1px solid #f2dce7;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.main-nav ul {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.main-nav li a {
+    display: block;
+    padding: 8px 14px;
+    border-radius: 20px;
+    color: #74445d;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.main-nav li a:hover {
+    background: #ffe5f0;
+    color: #b94f82;
+}
+
+/* ПРАКТИЧНА №7: ФОРМА ВХОДУ В НАВІГАЦІЇ */
+form.login-form {
+    padding: 8px 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    width: 115px;
+    padding: 8px 10px;
+    border: 1px solid #edc6d8;
+    border-radius: 18px;
+    outline: none;
+}
+
+.login-form input[type="submit"],
+#submit {
+    padding: 9px 16px;
+    border: 0;
+    border-radius: 20px;
+    background: #d979a5;
+    color: white;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.login-form input[type="submit"]:hover,
+#submit:hover {
+    background: #b94f82;
+}
+
+/* ГОЛОВНА СТОРІНКА */
+.hero-section {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 50px;
+    padding: 65px 0;
+}
+
+.eyebrow {
+    color: #c16b92;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero-copy h2 {
+    color: #713d59;
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1.2;
+    margin: 12px 0;
+}
+
+.hero-copy p:not(.eyebrow) {
+    max-width: 540px;
+}
+
+.hero-photo img {
+    width: 100%;
+    max-height: 430px;
+    object-fit: cover;
+    border-radius: 48% 48% 22px 22px;
+    box-shadow: 15px 15px 0 #f6d5e4;
+}
+
+.pink-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 22px;
+    border-radius: 25px;
+    background: #d979a5;
+    color: white;
+    transition: .3s;
+}
+
+.pink-button:hover {
+    background: #b94f82;
+    transform: translateY(-2px);
+}
+
+.intro-section {
+    padding: 38px 0;
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.intro-section h2,
+.skills-section h2,
+.video-section h2,
+.contact-info h2,
+.comment-section h2 {
+    color: #713d59;
+    margin-top: 5px;
+}
+
+.preview-grid,
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 25px 0 65px;
+}
+
+.preview-card,
+.skill-item {
+    padding: 25px;
+    background: white;
+    border: 1px solid #f3dce7;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(160, 91, 125, .07);
+}
+
+.card-number {
+    color: #d979a5;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.preview-card h3,
+.skill-item h3 {
+    color: #874765;
+}
+
+.preview-card a {
+    color: #b94f82;
+    font-weight: bold;
+}
+
+/* ABOUT */
+.about-layout {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    align-items: center;
+    gap: 45px;
+    padding: 55px 0 35px;
+}
+
+.about-photo img {
+    width: 100%;
+    max-height: 480px;
+    object-fit: cover;
+    border-radius: 22px;
+    box-shadow: 12px 12px 0 #f6d5e4;
+}
+
+.about-text h2 {
+    color: #713d59;
+    font-size: 34px;
+}
+
+.skills-section {
+    padding: 30px 0;
+    text-align: center;
+}
+
+.skill-item span {
+    color: #d979a5;
+    font-size: 28px;
+}
+
+.about-extra {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+    padding: 35px 0 65px;
+}
+
+.about-extra h2 {
+    color: #713d59;
+}
+
+.extra-photo img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+/* ПРАКТИЧНА №5: ЗБІЛЬШЕННЯ ФОТО ПРИ НАВЕДЕННІ */
+.inline-img img {
+    transform: scale(0.95);
+    transition: .3s;
+    max-width: 100%;
+}
+
+.inline-img img:hover {
+    transform: scale(1);
+}
+
+/* ГАЛЕРЕЯ */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    padding: 25px 0 55px;
+}
+
+.gallery-card {
+    margin: 0;
+    padding: 12px;
+    background: white;
+    border: 1px solid #f2dce7;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(160, 91, 125, .07);
+    overflow: hidden;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.gallery-card figcaption {
+    padding: 10px 5px 3px;
+    color: #874765;
+    text-align: center;
+}
+
+/* ПРАКТИЧНА №6: ВІДЕО */
+.video-section {
+    padding: 35px 0 65px;
+    text-align: center;
+}
+
+.multimedia {
+    overflow: auto;
+    margin: 25px -5px 0;
+}
+
+.multimedia-video {
+    display: inline-block;
+    padding-left: 5px;
+    padding-right: 5px;
+    width: 33.33%;
+    box-sizing: border-box;
+}
+
+.multimedia-video video {
+    display: block;
+    width: 100%;
+    border-radius: 12px;
+    background: #f4dce7;
+}
+
+.multimedia-video p {
+    color: #874765;
+    font-weight: bold;
+}
+
+/* CONTACTS І ПРАКТИЧНА №7 */
+.contact-layout {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 45px;
+    padding: 60px 0 75px;
+}
+
+.contact-info,
+.comment-section {
+    padding: 28px;
+    background: white;
+    border: 1px solid #f2dce7;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(160, 91, 125, .07);
+}
+
+#comment {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#comment label {
+    color: #874765;
+    font-weight: bold;
+}
+
+#comment input[type="text"],
+#comment input[type="email"],
+#comment textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #edc6d8;
+    border-radius: 12px;
+    background: #fffafd;
+    color: #493744;
+    font: inherit;
+}
+
+#comment textarea {
+    resize: vertical;
+}
+
+#comment input:focus,
+#comment textarea:focus {
+    outline: 2px solid #efb4ce;
+}
+
+#submit {
+    align-self: flex-start;
+    margin-top: 8px;
+}
+
+.form-note {
+    color: #927987;
+    font-size: 12px;
+}
+
+/* ПІДВАЛ */
+.site-footer {
+    padding: 22px;
+    background: #713d59;
+    color: #fff;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+/* АДАПТАЦІЯ ДЛЯ ТЕЛЕФОНІВ */
+@media (max-width: 760px) {
+    .main-nav {
+        justify-content: center;
+    }
+
+    .main-nav ul {
+        justify-content: center;
+    }
+
+    .login-form {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-section,
+    .about-layout,
+    .about-extra,
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-section {
+        padding: 40px 0;
+        gap: 30px;
+    }
+
+    .preview-grid,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .multimedia-video {
+        width: 100%;
+        float: none;
+        margin-bottom: 18px;
+    }
+}

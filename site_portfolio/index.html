@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anna Andreeva | Portfolio</title>
+    <link rel="stylesheet" type="text/css" href="css/normalize.css">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <p class="logo">ANNA<span>。</span></p>
+    <h1>Привіт! Я Анна Андреєва</h1>
+    <h2>Моє особисте портфоліо</h2>
+    <p class="header-text">Тут зібрані мої навчальні роботи, творчі проєкти та інформація про мене.</p>
+
+    <!-- Практична №5: блок для CSS-анімації -->
+    <div class="square" aria-label="Анімований квадрат"></div>
+</header>
+
+<nav class="main-nav">
+    <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="info.html">Про мене</a></li>
+        <li><a href="gallery.html">Галерея</a></li>
+        <li><a href="form.html">Контакти</a></li>
+    </ul>
+
+    <!-- Практична №7: навчальна форма входу -->
+    <form class="login-form" action="#">
+        <input type="text" placeholder="Login" required>
+        <input type="password" placeholder="Password" required>
+        <input type="submit" value="Sign In">
+    </form>
+</nav>
+
+<main class="container">
+    <section class="hero-section">
+        <div class="hero-copy">
+            <p class="eyebrow">WELCOME TO MY WEBSITE</p>
+            <h2>Творчість, навчання<br>та мої ідеї ♡</h2>
+            <p>Я навчаюся створювати вебсайти та працювати з різними цифровими інструментами. Це портфоліо показує мої роботи й те, чого я навчилася.</p>
+            <a class="pink-button" href="gallery.html">Переглянути роботи</a>
+        </div>
+        <div class="hero-photo inline-img">
+            <!-- Заміни images/1.jpg на своє головне фото, назву файлу залиш 1.jpg -->
+            <img src="images/1.jpg" alt="Моє фото">
+        </div>
+    </section>
+
+    <section class="intro-section">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2>Ласкаво прошу до мого портфоліо!</h2>
+        <p>На цьому сайті можна познайомитися зі мною, переглянути мої фотографії та навчальні проєкти. Я поступово наповнюватиму портфоліо новими роботами.</p>
+    </section>
+
+    <section class="preview-grid">
+        <article class="preview-card">
+            <span class="card-number">01</span>
+            <h3>Про мене</h3>
+            <p>Коротка інформація, мої інтереси та навички.</p>
+            <a href="info.html">Дізнатися більше →</a>
+        </article>
+        <article class="preview-card">
+            <span class="card-number">02</span>
+            <h3>Мої роботи</h3>
+            <p>Фотографії, творчі завдання та відеопроєкти.</p>
+            <a href="gallery.html">Відкрити галерею →</a>
+        </article>
+        <article class="preview-card">
+            <span class="card-number">03</span>
+            <h3>Контакти</h3>
+            <p>Сторінка для зв'язку та надсилання коментаря.</p>
+            <a href="form.html">Зв'язатися →</a>
+        </article>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Anna Andreeva | My Portfolio</p>
+</footer>
+
+</body>
+</html>
